@@ -8,80 +8,91 @@
 
 <img src="https://img.shields.io/badge/Computer_Engineering-Thapar_Institute-8B6FD6?style=for-the-badge&labelColor=EDE7FA&color=8B6FD6" alt="Computer Engineering at Thapar Institute" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Jasmeen07&label=Profile+views&color=8B6FD6&style=flat-square" alt="Profile views" />
-
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
-
-## Table of Contents
-
-| 01 | 02 | 03 | 04 | 05 |
-|:--:|:--:|:--:|:--:|:--:|
-| [About Me](#about-me) | [Tech Stack](#tech-stack) | [Featured Projects](#featured-projects) | [GitHub Stats](#github-stats) | [Connect](#lets-connect) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
 
 ## About Me
 
-I'm a Computer Engineering student at **Thapar Institute of Engineering & Technology**, interested in building intelligent applications and understanding the systems behind them.
+<div align="center">
 
-I enjoy working across machine learning and software engineering: experimenting with models, designing backend systems, and turning ideas into functional projects.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=100000&color=2B1F4A&center=true&vCenter=true&width=700&height=40&lines=I+build+things+that+think%2C+and+the+systems+that+carry+them." alt="I build things that think, and the systems that carry them." />
 
-```text
-focus       : AI / ML, Computer Vision, Backend Engineering
-exploring   : LLMs, AI Agents, Distributed Systems
-building    : Intelligent applications & scalable systems
-approach    : Learn. Build. Debug. Improve.
+</div>
+
+<br/>
+
+I'm a Computer Engineering student at **Thapar Institute of Engineering & Technology**. I like working where machine learning meets software engineering: experimenting with models, designing backends, and turning ideas into working projects.
+
+```python
+class Jasmeen:
+    studying  = "Computer Engineering @ Thapar Institute"
+    focus     = ["AI / ML", "Computer Vision", "Backend Engineering"]
+    exploring = ["LLMs", "AI Agents", "Distributed Systems"]
+    building  = "intelligent applications & scalable systems"
+
+    def approach(self):
+        while True:
+            learn()
+            build()
+            debug()
+            improve()
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
 
 ## Tech Stack
 
-<div align="center">
-
-**Languages**
-
-<img src="https://img.shields.io/badge/C%2B%2B-8B6FD6?style=flat-square" alt="C++" />
-<img src="https://img.shields.io/badge/Python-8B6FD6?style=flat-square" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-8B6FD6?style=flat-square" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-8B6FD6?style=flat-square" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Java-8B6FD6?style=flat-square" alt="Java" />
-
-<br/>
-
-**Frameworks & Backend**
-
-<img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
-<img src="https://img.shields.io/badge/React-8B6FD6?style=flat-square" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-8B6FD6?style=flat-square" alt="Next.js" />
-<img src="https://img.shields.io/badge/Node.js-8B6FD6?style=flat-square" alt="Node.js" />
-
-<br/>
-
-**Databases & Infrastructure**
-
-<img src="https://img.shields.io/badge/MySQL-8B6FD6?style=flat-square" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-8B6FD6?style=flat-square" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-8B6FD6?style=flat-square" alt="Redis" />
-<img src="https://img.shields.io/badge/Supabase-8B6FD6?style=flat-square" alt="Supabase" />
-<img src="https://img.shields.io/badge/Docker-8B6FD6?style=flat-square" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-8B6FD6?style=flat-square" alt="Linux" />
-
-<br/>
-
-**AI / ML & Tools**
-
-<img src="https://img.shields.io/badge/PyTorch-8B6FD6?style=flat-square" alt="PyTorch" />
-<img src="https://img.shields.io/badge/OpenCV-8B6FD6?style=flat-square" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Git-8B6FD6?style=flat-square" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-8B6FD6?style=flat-square" alt="GitHub" />
-<img src="https://img.shields.io/badge/Figma-8B6FD6?style=flat-square" alt="Figma" />
-
-</div>
+<table>
+<tr>
+<td width="22%" align="center" valign="middle">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:6D4FC2,100:8B6FD6&text=Languages&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Languages" />
+</td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/C%2B%2B-6D4FC2?style=for-the-badge" alt="C++" />
+<img src="https://img.shields.io/badge/Python-6D4FC2?style=for-the-badge" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-6D4FC2?style=for-the-badge" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-6D4FC2?style=for-the-badge" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Java-6D4FC2?style=for-the-badge" alt="Java" />
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:7A5BCB,100:9A80E0&text=Frameworks&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Frameworks" />
+</td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=for-the-badge" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-8B6FD6?style=for-the-badge" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-8B6FD6?style=for-the-badge" alt="Next.js" />
+<img src="https://img.shields.io/badge/Node.js-8B6FD6?style=for-the-badge" alt="Node.js" />
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:8B6FD6,100:B9A5F0&text=Data%20%26%20Infra&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Data and Infra" />
+</td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/MySQL-A48CE6?style=for-the-badge" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-A48CE6?style=for-the-badge" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-A48CE6?style=for-the-badge" alt="Redis" />
+<img src="https://img.shields.io/badge/Supabase-A48CE6?style=for-the-badge" alt="Supabase" />
+<img src="https://img.shields.io/badge/Docker-A48CE6?style=for-the-badge" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux-A48CE6?style=for-the-badge" alt="Linux" />
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:9A80E0,100:C9BAF5&text=AI%20%2F%20ML%20%26%20Tools&fontSize=16&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="AI ML and Tools" />
+</td>
+<td valign="middle">
+<img src="https://img.shields.io/badge/PyTorch-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="OpenCV" />
+<img src="https://img.shields.io/badge/Git-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="GitHub" />
+<img src="https://img.shields.io/badge/Figma-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="Figma" />
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
 
@@ -89,61 +100,35 @@ approach    : Learn. Build. Debug. Improve.
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### MedMatch AI
-
-**Prescription Understanding & Accessibility Assistant**
-
-An intelligent prescription understanding platform designed to make handwritten medical information more accessible through OCR and vision-language models.
-
-- Prescription text extraction
-- Vision-language model experimentation
-- Doctor-specific handwriting calibration
-- Confidence and ambiguity assessment
-
-**Tech:** Python · FastAPI · OCR · VLMs
-
-[View Repository →](https://github.com/Jasmeen07/UCS503P_202627_MedmatchAI)
-
+<td width="33%" align="center" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=MedMatch%20AI&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="MedMatch AI" />
+<p>Reads handwritten prescriptions using OCR and vision-language models.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-8B6FD6?style=flat-square" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
+<img src="https://img.shields.io/badge/OCR-8B6FD6?style=flat-square" alt="OCR" />
+</p>
+<p><a href="https://github.com/Jasmeen07/UCS503P_202627_MedmatchAI"><b>Repository</b></a></p>
 </td>
-<td width="33%" valign="top">
-
-### GrantGate
-
-**Responsible AI Model Access & Governance Platform**
-
-A zero-trust access governance system for controlled access to sensitive datasets, models, and resources.
-
-- Multi-role approval workflows
-- Explainable risk scoring
-- Purpose-bound access enforcement
-- Cryptographic audit logging
-- Policy-as-code validation
-
-**Tech:** Python · FastAPI · React · TypeScript · SQLite
-
-[View Repository →](https://github.com/Jasmeen07/GrantGate) · [Live Demo →](https://jasmeen07.github.io/Fourbidden-Routes-namoid/)
-
+<td width="33%" align="center" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=GrantGate&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="GrantGate" />
+<p>Zero-trust access governance for sensitive datasets and models.</p>
+<p>
+<img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-8B6FD6?style=flat-square" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-8B6FD6?style=flat-square" alt="TypeScript" />
+</p>
+<p><a href="https://github.com/Jasmeen07/GrantGate"><b>Repository</b></a> &nbsp;|&nbsp; <a href="https://jasmeen07.github.io/Fourbidden-Routes-namoid/"><b>Live Demo</b></a></p>
 </td>
-<td width="33%" valign="top">
-
-### Background Job System
-
-**Asynchronous Task Processing Infrastructure**
-
-A backend system that accepts jobs through an API and processes them asynchronously using queues and workers.
-
-- Redis-based job queue
-- FastAPI job submission and status APIs
-- MySQL persistent job storage
-- Worker-based task execution
-- Retry and recovery mechanisms
-
-**Tech:** Python · FastAPI · Redis · MySQL
-
-[View Repository →](https://github.com/Jasmeen07/background-job-system)
-
+<td width="33%" align="center" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=Background%20Jobs&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="Background Job System" />
+<p>Async task processing with Redis queues and worker-based execution.</p>
+<p>
+<img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Redis-8B6FD6?style=flat-square" alt="Redis" />
+<img src="https://img.shields.io/badge/MySQL-8B6FD6?style=flat-square" alt="MySQL" />
+</p>
+<p><a href="https://github.com/Jasmeen07/background-job-system"><b>Repository</b></a></p>
 </td>
 </tr>
 </table>
