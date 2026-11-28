@@ -14,30 +14,15 @@
 
 ## About Me
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=100000&color=2B1F4A&center=true&vCenter=true&width=700&height=40&lines=I+build+things+that+think%2C+and+the+systems+that+carry+them." alt="I build things that think, and the systems that carry them." />
-
-</div>
-
-<br/>
-
 I'm a Computer Engineering student at **Thapar Institute of Engineering & Technology**. I like working where machine learning meets software engineering: experimenting with models, designing backends, and turning ideas into working projects.
 
-```python
-class Jasmeen:
-    studying  = "Computer Engineering @ Thapar Institute"
-    focus     = ["AI / ML", "Computer Vision", "Backend Engineering"]
-    exploring = ["LLMs", "AI Agents", "Distributed Systems"]
-    building  = "intelligent applications & scalable systems"
+<div align="center">
 
-    def approach(self):
-        while True:
-            learn()
-            build()
-            debug()
-            improve()
-```
+<img src="assets/pixel-about.png" width="100%" alt="Pixel art of a laptop showing code, with books and a coffee cup" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1400&color=6D4FC2&center=true&vCenter=true&width=760&height=50&lines=FOCUS%3A+AI+%2F+ML+%2B+VISION+%2B+BACKEND;EXPLORING%3A+LLMS+%2B+AI+AGENTS;BUILDING%3A+SCALABLE+SYSTEMS;LEARN.+BUILD.+DEBUG.+IMPROVE." alt="Focus: AI / ML, Computer Vision, Backend. Exploring: LLMs, AI Agents. Building: scalable systems." />
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
 
@@ -45,8 +30,8 @@ class Jasmeen:
 
 <table>
 <tr>
-<td width="22%" align="center" valign="middle">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:6D4FC2,100:8B6FD6&text=Languages&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Languages" />
+<td width="26%" align="center" valign="middle">
+<img src="https://img.shields.io/badge/LANGUAGES-6D4FC2?style=for-the-badge" alt="Languages" />
 </td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/C%2B%2B-6D4FC2?style=for-the-badge" alt="C++" />
@@ -58,7 +43,7 @@ class Jasmeen:
 </tr>
 <tr>
 <td align="center" valign="middle">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:7A5BCB,100:9A80E0&text=Frameworks&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Frameworks" />
+<img src="https://img.shields.io/badge/FRAMEWORKS-7A5BCB?style=for-the-badge" alt="Frameworks" />
 </td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=for-the-badge" alt="FastAPI" />
@@ -69,7 +54,7 @@ class Jasmeen:
 </tr>
 <tr>
 <td align="center" valign="middle">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:8B6FD6,100:B9A5F0&text=Data%20%26%20Infra&fontSize=18&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Data and Infra" />
+<img src="https://img.shields.io/badge/DATA_AND_INFRA-8B6FD6?style=for-the-badge" alt="Data and Infra" />
 </td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/MySQL-A48CE6?style=for-the-badge" alt="MySQL" />
@@ -82,7 +67,7 @@ class Jasmeen:
 </tr>
 <tr>
 <td align="center" valign="middle">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=46&color=0:9A80E0,100:C9BAF5&text=AI%20%2F%20ML%20%26%20Tools&fontSize=16&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="AI ML and Tools" />
+<img src="https://img.shields.io/badge/AI_ML_AND_TOOLS-9A80E0?style=for-the-badge" alt="AI ML and Tools" />
 </td>
 <td valign="middle">
 <img src="https://img.shields.io/badge/PyTorch-C9BAF5?style=for-the-badge&labelColor=C9BAF5" alt="PyTorch" />
@@ -101,7 +86,7 @@ class Jasmeen:
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=MedMatch%20AI&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="MedMatch AI" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:EDE7FA,100:8B6FD6&text=MedMatch%20AI&fontSize=64&fontColor=2B1F4A&fontAlignY=50" width="100%" alt="MedMatch AI" />
 <p>Reads handwritten prescriptions using OCR and vision-language models.</p>
 <p>
 <img src="https://img.shields.io/badge/Python-8B6FD6?style=flat-square" alt="Python" />
@@ -111,17 +96,17 @@ class Jasmeen:
 <p><a href="https://github.com/Jasmeen07/UCS503P_202627_MedmatchAI"><b>Repository</b></a></p>
 </td>
 <td width="33%" align="center" valign="top">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=GrantGate&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="GrantGate" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:EDE7FA,100:8B6FD6&text=GrantGate&fontSize=64&fontColor=2B1F4A&fontAlignY=50" width="100%" alt="GrantGate" />
 <p>Zero-trust access governance for sensitive datasets and models.</p>
 <p>
 <img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
 <img src="https://img.shields.io/badge/React-8B6FD6?style=flat-square" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-8B6FD6?style=flat-square" alt="TypeScript" />
 </p>
-<p><a href="https://github.com/Jasmeen07/GrantGate"><b>Repository</b></a> &nbsp;|&nbsp; <a href="https://jasmeen07.github.io/Fourbidden-Routes-namoid/"><b>Live Demo</b></a></p>
+<p><a href="https://github.com/Jasmeen07/GrantGate"><b>Repository</b></a></p>
 </td>
 <td width="33%" align="center" valign="top">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:EDE7FA,100:8B6FD6&text=Background%20Jobs&fontSize=22&fontColor=2B1F4A&fontAlignY=52" width="100%" alt="Background Job System" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:EDE7FA,100:8B6FD6&text=Background%20Jobs&fontSize=64&fontColor=2B1F4A&fontAlignY=50" width="100%" alt="Background Job System" />
 <p>Async task processing with Redis queues and worker-based execution.</p>
 <p>
 <img src="https://img.shields.io/badge/FastAPI-8B6FD6?style=flat-square" alt="FastAPI" />
