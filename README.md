@@ -130,8 +130,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering & Techno
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jasmeen07&show_icons=true&hide_border=true&bg_color=F7F3FF&title_color=6D4FC2&icon_color=8B6FD6&text_color=3A3A4A" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasmeen07&layout=compact&hide_border=true&bg_color=F7F3FF&title_color=6D4FC2&text_color=3A3A4A" alt="Top languages" />
+<img src="top-languages.svg" width="80%" alt="Top languages: Python, JavaScript, TypeScript, Jupyter, Java, HTML" />
 
 <br/><br/>
 
