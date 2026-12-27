@@ -12,6 +12,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:EDE7FA,50:8B6FD6,100:EDE7FA" width="100%" alt="" />
 
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-jasmeen07.github.io-6D4FC2?style=for-the-badge&logo=githubpages&logoColor=white)](https://jasmeen07.github.io/)
+
+</div>
+
 ## About Me
 
 I'm a Computer Engineering student at **Thapar Institute of Engineering & Technology**. I like working where machine learning meets software engineering: experimenting with models, designing backends, and turning ideas into working projects.
@@ -139,6 +145,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering & Techno
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-jasmeen07.github.io-6D4FC2?style=for-the-badge&logo=githubpages&logoColor=white)](https://jasmeen07.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Jasmeen07-8B6FD6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jasmeen07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B6FD6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jasmeenkaur07/)
 [![Email](https://img.shields.io/badge/Email-Say_hi-8B6FD6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jasmeenbhathal07@gmail.com)
